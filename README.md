@@ -1,1 +1,3 @@
-# Study Planner (SDU edition)
+
+# My Study Planner
+
